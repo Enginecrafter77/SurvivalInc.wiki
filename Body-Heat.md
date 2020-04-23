@@ -43,6 +43,8 @@ Also, armor type effects this. All materials have a value called thermal conduct
 
 These value modifiers are applied to the base exchange using simple multiplications. As a result, it may be extremely dangerous to go bathing in your full-dia armor during Winter.
 
+![Armor](https://dl.dropboxusercontent.com/s/xplscnr1wpf9q0s/armordiff.png?dl=1)
+
 ## Final calculation
 The process of calculating your body heat can be described as "equalization". Your body temperature will adapt to the **External Temperature** by small steps (**Heat Exchange rate**) each tick.
 
