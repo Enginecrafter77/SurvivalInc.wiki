@@ -22,7 +22,7 @@ Yeah, all these are governed by the temperature of the biome. What Survival Inc.
 is that it basically injects new temperatures inside the biomes, causing them to
 exhibit different characteristics.
 
-> Info for modders: The injecting is done via reflections. Access Transformers would not work in obfuscated environment.
+> **Info for modders**: The injecting is done via reflections. Access Transformers would not work in obfuscated environment.
 
 ### Terrain Generation
 The season characteristics do NOT affect terrain generation, i.e. there will still be spruce wood
@@ -48,6 +48,10 @@ you don't have to worry much, see below (section farming)!
 When the temperatures get high enough in certain biome, the snow and ice will start melting.
 
 How the melting looks depends on the selected **Melting Controller**
+
+> **Info for modders**: You can add your own melting transformations by extending `enginecrafter77.survivalinc.blocks.BlockMelting` and registering it to
+`enginecrafter77.survivalinc.season.melting.MeltingController.meltmap` (you need
+to wrap it in `MelterEntry` object first.
 
 ## Melting Controllers
 Due to the wide nature of hardware and software available to users, performance concerns may
