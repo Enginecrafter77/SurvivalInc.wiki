@@ -17,8 +17,7 @@ of 5% per tick (100% per second). This means that being only a second fully subm
 a 2 blocks deep water puddle can ramp up your wetness under 1 second!
 
 This can be especially dangerous during winter if body heat is enabled.
-See the [https://github.com/Enginecrafter77/SurvivalInc/wiki/Wetness#heat-exchange](heat exchange)
-paragraph under consequences section.
+See the heat exchange paragraph under consequences section.
 
 ### Natural Drying
 You can't be drenched in water forever, of course! As the water evaporates, your wetness gradualy decreases.
