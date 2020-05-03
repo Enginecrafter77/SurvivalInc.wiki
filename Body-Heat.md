@@ -1,4 +1,4 @@
-# Body Heat
+![Body Heat](https://dl.dropboxusercontent.com/s/7h83qaqsjrdaqsb/banner-heat.png?dl=1)
 
 Body heat states, well, how warm you feel. Or how warm you really are. It's just a point of view.
 Anyways, body heat is calculated from numerous factors. But at first, let's get some terminology clear, shall we?
