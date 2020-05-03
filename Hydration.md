@@ -1,8 +1,6 @@
-# Hydration
+![Hydration](https://dl.dropboxusercontent.com/s/dfl9sky7ocahxeb/banner-hydration.png?dl=1)
 
-![](https://dl.dropboxusercontent.com/s/3kb732amda62ky4/hydration-icon.png?dl=1)
-
-Just as the name states, hydration roughly means how much water do your cells have at disposal. Hydration is measured in %, and therefore ranges from 0% to 100%.
+Just as the name states, hydration roughly means how much water do your bodily cells have at disposal. Hydration is measured in %, and therefore ranges from 0% to 100%.
 
 ## How to replenish hydration?
 There are currently 2 ways players can replenish their lost hydration:
