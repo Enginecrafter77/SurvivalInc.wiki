@@ -22,7 +22,14 @@ Yeah, all these are governed by the temperature of the biome. What Survival Inc.
 is that it basically injects new temperatures inside the biomes, causing them to
 exhibit different characteristics.
 
-> **Info for modders**: The injecting is done via reflections. Access Transformers would not work in obfuscated environment.
+> **Info for modders**: In order for a biome to be fully compatible with Survival Inc. system, it needs to stay in the vanilla temperature range. Other than that, the biome temperature controller applies to all biomes registered inside the forge registry. That means you don't have to worry about registering your biome somewhere else.
+
+Each season has it's characteristic temperature offset that is applied to each biome's base temperature.
+This offset is configurable via the mod configuration under Seasons category. Seasons are designed to
+reach their designated temperature offset in their half, gradually changing the temperature between these
+peak days. The temperature changes in a linear manner. For example, in Summer the temperature offset is +0.5
+and in Autumn it's 0, so the days in-between will have temperatures in range 0.5 and 0, with falling linear
+monotonicity.
 
 ### Terrain Generation
 The season characteristics do NOT affect terrain generation, i.e. there will still be spruce wood
