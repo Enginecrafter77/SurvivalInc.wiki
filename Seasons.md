@@ -1,5 +1,7 @@
 ![Seasons](https://dl.dropboxusercontent.com/s/noua8ah9j5tz7nh/banner-seasons.png?dl=1)
 
+> Contrary to popular belief, the world is certainly NOT that flat and even more certainly isn't completely constant. Things change. And we change with them. Damn philosophers and their "Tempora mutantur et nos mutamur in illis". Anyways, the scientists here at Survival Inc. have proven the existence of some periods in time, which they decided together to call them the "Seasons". They are basically periods in time that change. According to one employee who states he "overheard their murmurs", they discovered they are roughly 14 days long. Also, he states that one may not want to be out in the winter. What a fool! Does he really think some "Winter" can beat a person in "full-dia", just because some nonsense called "heat conductivity"? Pfft!
+
 Seasons are a prominent feature of Survival Inc.
 Seasons are, by definition, a periodically repeating periods that are characteristic by their weather conditions.
 
