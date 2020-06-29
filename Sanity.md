@@ -33,25 +33,26 @@ When your wetness rises above 50%, you will start losing sanity at rate of 0.005
 or 0,1% per second. It's not world-breaking, but it will take it's toll on heavy swimmers.
 
 ### Entities
-You're right! Cuddlign with your cute wolfie can also give you a fair amount of sanity!
+You're right! Cuddling with your cute wolfie can also give you a fair amount of sanity!
 
-When you get any entity considered friendly (such as animals and/or villagers), your sanity
-starts to replenish at rate of 0,006% per tick (0,12%/s) per every such entity.
+When you get close to any entity that can be considered friendly (such as animals and/or villagers),
+your sanity starts to replenish at rate of 0,006% per tick (0,12%/s) per every such entity.
 
 But beware of hostile mobs! Every hostile mob in your proximity zone (6x6x6 blocks) takes
 away 0.003% of sanity per tick (0,06%/s). It's not much, but a horde of 16 zombies can take
 0,96% per second. That's almost the same as being in complete darkness!
 
-And at last, there are wolves. As everyone of us knows (if you don't know don't even hit that download button),
-wolves are tameable. In their default state, they give the same bonus as any other friendly animal.
-When a player tames a wolf, he/she receives 4% of sanity back and the tamed wolf grants 4x the amount of
-sanity the ordinary animals do. That is: 0,024% per tick, or 0,48% per second. Like in the case of ordinary
-livestock, the bonus from all tamed wolves in an area stacks. That means if you have 4 dogs, you get 0,096% of sanity per tick (1,92%/s).
+And at last, there are wolves. As everyone knows, wolves are the only tameable mobs in vanilla minecraft (and
+if you didn't know, don't even dare to hit that download button!). In their default state, they give the same
+bonus as any other friendly animal. When a player tames a wolf, he/she receives 4% of sanity back and the tamed
+wolf grants 4x the amount of sanity the ordinary animals do. That is: 0,024% per tick, or 0,48% per second. Like
+in the case of ordinary livestock, the bonus from all tamed wolves in an area stacks. That means if you have 4
+dogs, you get 0,096% of sanity per tick (1,92%/s).
 
 All these values can be configured under the sanity config.
 
-> Info for modders: The checking is done by checking the superclass of the entity. Friendly mobs are considered those which inherit from _EntityCreature_, hostile mobs are considered those which inherit from _EntityMob_ and tameable mobs
-are considered those who inherit from _EntityTameable_. This allows for support of any correctly implemented mobs from other mods.
+> Info for modders: The checking is done by checking the superclass of the entity. Friendly mobs are considered those which inherit from _EntityCreature_, while hostile mobs are considered those which inherit from _EntityMob_. Tameable mobs
+are considered those who inherit from _EntityTameable_. This approach allows for support of any (well, most) correctly implemented mobs from other mods.
 
 ### Eating
 Now, when you eat raw chicken, you won't only get poison, but also an instant massive sanity drain!
