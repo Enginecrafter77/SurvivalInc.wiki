@@ -51,7 +51,7 @@ will start freezing.
 
 This can be a little bit dangerous for your farms, since their water reserves will
 freeze during winter, most probably also turning your farmland soil into dirt. But
-you don't have to worry much, see below (section farming)!
+you don't have to worry much, keep on reading!
 
 ### Melting
 When the temperatures get high enough in certain biome, the snow and ice will start melting.
