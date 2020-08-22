@@ -60,7 +60,7 @@ How the melting looks depends on the selected **Melting Controller**
 
 > **Info for modders**: You can add your own melting transformations by extending `enginecrafter77.survivalinc.blocks.BlockMelting` and registering it to
 `enginecrafter77.survivalinc.season.melting.MeltingController.meltmap` (you need
-to wrap it in `MelterEntry` object first.
+to wrap it in `MelterEntry` object first). You can see an example of registering melting block [here](https://github.com/Enginecrafter77/SurvivalInc/blob/master/src/main/java/enginecrafter77/survivalinc/CommonProxy.java#L49).
 
 ## Melting Controllers
 Due to the wide nature of hardware and software available to users, performance concerns may
