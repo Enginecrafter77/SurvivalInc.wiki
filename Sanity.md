@@ -17,6 +17,13 @@ Just lying in bed peacefully will grant you 0.004% per tick, or 0.08% per second
 
 Additionally, when you wake up, you restore 1/3 of your maximum sanity!
 
+Also, the days of your mining for a whole month are over. Steve/Alex is a human, and humans
+naturally need sleep. With Survival Inc., your sleep schedule matters. If you go without sleeping
+for too long (1 minecraft day (24000 ticks) by default), you start to lose sanity. This sanity
+penalty rises linearly from 0 to the value specified in config (0.04 by default), which is reached
+on day 5 by default. Sleeping in a bed will reset the counter, allowing you to stay up to 1 day
+awake again without losing sanity.
+
 ### Darkness
 > Did I hear footsteps? Or was it just the water dripping from between the rocks?
 For a long time, mojang has kept that from us. But now we know. And we are gonna tell the world.
