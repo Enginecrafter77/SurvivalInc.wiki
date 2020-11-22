@@ -1,6 +1,6 @@
 # Using the API
 
-**DISCLAIMER**: This guide applies only on versions following commit [488e2b7](https://github.com/Enginecrafter77/SurvivalInc/commit/488e2b7fb9834ba90e9dd4070bf3d6e1ef1ba4ea) will be able to use this procedure. If you want to use an older version, you will need to create the source and binary jar manually (using build and sourceJar gradle tasks).
+**DISCLAIMER**: This guide applies only on versions following commit [488e2b7](https://github.com/Enginecrafter77/SurvivalInc/commit/488e2b7fb9834ba90e9dd4070bf3d6e1ef1ba4ea). If you want to use an older version, you will need to create the source and binary jar manually (using build and sourceJar gradle tasks). Alternatively, you can patch the build.gradle yourself to include the maven publish task, and then use the provided guide.
 
 Since I don't have money for external hosting of maven repository, the process is a little bit more difficult.
 The process takes advantage of maven local repositories. That means that in order to use survival inc
