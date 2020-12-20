@@ -18,7 +18,7 @@ git clone http://github.com/Enginecrafter77/SurvivalInc.git
 git checkout <version-tag>
 ```
 ### Prepare the environment for compilation
-This step setups the environment for decompilation of minecraft. It may be also possible to use the setupCiWorkspace task, albeit I have not tried it yet.
+This step setups the environment for decompilation of minecraft. It may be also possible to use the setupCiWorkspace task, although I have not tried it yet.
 ```
 ./gradlew setupDecompWorkspace
 ```
