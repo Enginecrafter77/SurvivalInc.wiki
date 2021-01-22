@@ -4,7 +4,7 @@
 
 **ATTENTION!** This setup method was deprecated as of 14.01.2021
 
-Since 14.01.2021, Survival Inc. uses [bintray](bintray.com) to host it's artifacts, so that they may be accessible directly by gradle.
+Since 14.01.2021, Survival Inc. uses [bintray](https://bintray.com/enginecrafter77/mods/survivalinc) to host it's artifacts, so that they may be accessible directly by gradle.
 
 Use this code to add Survival Inc. as a dependency to your project.
 
