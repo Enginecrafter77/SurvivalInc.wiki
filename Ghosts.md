@@ -39,7 +39,7 @@ doesn't affect anything overworldly. Probably.
 ## Practical
 Ghosts are player-controlled entities that behave much like limited spectators. The sole
 property of ghosts is their ghost energy, which is displayed as white hearts with ghost face.
-Hostile mobs don't attach ghosts as their targets. Even if they did so, the ghosts are
+Hostile mobs don't attack ghosts as their targets. Even if they did so, the ghosts are
 invulnerable to most kinds of damage. Ghosts are also not affected by all the other stats
 like heat, hydration, sanity and wetness.
 
