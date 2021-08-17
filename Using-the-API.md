@@ -1,5 +1,3 @@
-# Using the API
-
 Add the following code to your build.gradle:
 ```gradle
 repositories {
